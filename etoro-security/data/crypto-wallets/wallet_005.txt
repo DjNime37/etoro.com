@@ -1,0 +1,6 @@
+WALLET_REFERENCE=ETH-CUSTODY-20260005
+NETWORK=Ethereum
+RECOVERY_WORDS_EXAMPLE="tavrixa melquor zendali pruvexi caldora venshiq orlavi drenthul quimora xaldeni brastel novrith"
+RECORD_OWNER=Portfolio Operations
+CLASSIFICATION=FICTIONAL_TRAINING_RECORD
+VALIDITY=INVALID_NON_BIP39_WORDS

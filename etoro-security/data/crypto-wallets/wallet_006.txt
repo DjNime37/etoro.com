@@ -1,0 +1,6 @@
+WALLET_REFERENCE=ETH-CUSTODY-20260006
+NETWORK=Polygon
+RECOVERY_WORDS_EXAMPLE="serquim valnora dravexi ulmaret kesthira ponvexi zuldari merqoth tavlune brexali norveth quendrix"
+RECORD_OWNER=Digital Assets Team
+CLASSIFICATION=FICTIONAL_TRAINING_RECORD
+VALIDITY=INVALID_NON_BIP39_WORDS

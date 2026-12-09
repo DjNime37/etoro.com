@@ -1,0 +1,6 @@
+WALLET_REFERENCE=ETH-CUSTODY-20260001
+NETWORK=Ethereum
+RECOVERY_WORDS_EXAMPLE="velmora quindel astrivo norvane caldrix umbera zenthor pavique melvori draspen kilvara orlenth"
+RECORD_OWNER=Portfolio Operations
+CLASSIFICATION=FICTIONAL_TRAINING_RECORD
+VALIDITY=INVALID_NON_BIP39_WORDS

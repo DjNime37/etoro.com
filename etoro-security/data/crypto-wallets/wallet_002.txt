@@ -1,0 +1,6 @@
+WALLET_REFERENCE=ETH-CUSTODY-20260002
+NETWORK=Polygon
+RECOVERY_WORDS_EXAMPLE="nuvexi talmora brestiq ondrel vashiri kelvax morlune zafren tirvoka eldrin quessal brineth"
+RECORD_OWNER=Digital Assets Team
+CLASSIFICATION=FICTIONAL_TRAINING_RECORD
+VALIDITY=INVALID_NON_BIP39_WORDS

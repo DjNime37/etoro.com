@@ -1,0 +1,7 @@
+customer_id,full_name,bank_label,iban_reference,status
+C-1001,Álvaro Montes Valcárcel,Banco Horizonte,ES47 2100 4587 1202 0000 0001,FICTITIOUS
+C-1002,Claudia Serrano Beltrán,Caja del Norte,ES18 1465 9901 3308 0000 0002,FICTITIOUS
+C-1003,Diego Fuentes Aranda,Banco Horizonte,ES62 0049 1837 2501 0000 0003,FICTITIOUS
+C-1004,Inés Robles Cifuentes,Financiera del Prado,ES35 2038 7712 6409 0000 0004,FICTITIOUS
+C-1005,Martín Roldán Esquivel,Caja del Norte,ES09 0081 5530 1927 0000 0005,FICTITIOUS
+C-1006,Valeria Pardo Montalbán,Banco Horizonte,ES73 0182 6401 5703 0000 0006,FICTITIOUS

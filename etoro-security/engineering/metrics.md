@@ -1,0 +1,1 @@
+# Metrics\n\nUse `git rev-list --count HEAD` for commits, `find src -name '*.php' | wc -l` for source files, and `find src -name '*.php' -print0 | xargs -0 cat | wc -l` for PHP source lines. PR/review/discussion files are simulated.\n

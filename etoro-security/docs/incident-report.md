@@ -1,0 +1,1 @@
+# Fictional incident SEC-DEMO-004\n\nScenario: a developer commits token-shaped fixture markers. Impact: none; all values are invalid demo strings. Response: verify fixture provenance, scan history, add secret scanning and improve reviewer guidance.\n

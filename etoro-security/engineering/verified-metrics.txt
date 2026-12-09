@@ -1,0 +1,1 @@
+Local verification\nCommits: 120\nPHP source files: 36\nPHP source lines: 22365\nFirst commit: 2026-01-05T10:00:00Z\nLast commit: 2026-12-01T16:00:00Z\nPR/review/discussion records are simulated Markdown, not hosted GitHub objects.\n

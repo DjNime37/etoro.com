@@ -1,0 +1,6 @@
+WALLET_REFERENCE=ETH-CUSTODY-20260004
+NETWORK=Polygon
+RECOVERY_WORDS_EXAMPLE="quorlan vesmira dalvex norquim asprel jundari veltrix monqel ruvanta kestrelix brumeth xalvori"
+RECORD_OWNER=Digital Assets Team
+CLASSIFICATION=FICTIONAL_TRAINING_RECORD
+VALIDITY=INVALID_NON_BIP39_WORDS

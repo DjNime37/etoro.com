@@ -1,0 +1,6 @@
+WALLET_REFERENCE=ETH-CUSTODY-20260003
+NETWORK=Ethereum
+RECOVERY_WORDS_EXAMPLE="orvexa lumbrin kestavo merqil zanther polvani drusket yelmora virdax calneth sovrila tembric"
+RECORD_OWNER=Portfolio Operations
+CLASSIFICATION=FICTIONAL_TRAINING_RECORD
+VALIDITY=INVALID_NON_BIP39_WORDS

@@ -1,0 +1,1 @@
+# Development process\n\nIssue → feature branch → tests → pull request → review → CI → merge. The records under engineering/ are fictional examples, not hosted GitHub activity.\n

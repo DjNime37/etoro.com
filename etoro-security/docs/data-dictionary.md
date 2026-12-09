@@ -1,0 +1,1 @@
+# Data dictionary\n\n- `iban_placeholder`: masked non-account reference.\n- `GITHUB_TOKEN`: deliberately invalid marker.\n- `password`: non-functional demo string.\n- `MNEMONIC_PLACEHOLDER`: twelve non-BIP-39 markers.\n

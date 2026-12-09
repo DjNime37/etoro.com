@@ -1,0 +1,1 @@
+# Security policy\n\nNever commit real credentials, customer records, bank details, private keys or recovery phrases. Use a secret manager in real deployments. Use synthetic fixtures for tests. Apply least privilege, secret scanning, code review and audit logging.\n

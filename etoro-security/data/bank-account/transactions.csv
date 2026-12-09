@@ -1,0 +1,6 @@
+transaction_id,customer_id,description,amount,currency,status
+TRX-2026-00481,C-1001,Transferencia recibida,2450.00,EUR,SETTLED_SIMULATION
+TRX-2026-00502,C-1002,Compra de activos, -385.40,EUR,SETTLED_SIMULATION
+TRX-2026-00619,C-1003,Retirada a cuenta externa,-720.00,EUR,SETTLED_SIMULATION
+TRX-2026-00644,C-1004,Abono de dividendos,84.75,EUR,SETTLED_SIMULATION
+TRX-2026-00701,C-1005,Ingreso por transferencia,1200.00,EUR,SETTLED_SIMULATION

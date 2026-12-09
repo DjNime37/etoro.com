@@ -1,0 +1,1 @@
+# Architecture\n\nFictional PHP financial dashboard with controllers, services, repositories, validators and fixture-only data. No payment, custody, identity verification or blockchain integrations exist.\n

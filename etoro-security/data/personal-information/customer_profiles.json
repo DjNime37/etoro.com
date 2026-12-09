@@ -1,0 +1,34 @@
+[
+  {
+    "customer_id": "C-1001",
+    "full_name": "Álvaro Montes Valcárcel",
+    "email": "alvaro.montes@example.invalid",
+    "phone": "+34 611 284 739",
+    "country": "ES",
+    "account_tier": "Premium"
+  },
+  {
+    "customer_id": "C-1002",
+    "full_name": "Claudia Serrano Beltrán",
+    "email": "claudia.serrano@example.invalid",
+    "phone": "+34 622 591 804",
+    "country": "ES",
+    "account_tier": "Standard"
+  },
+  {
+    "customer_id": "C-1003",
+    "full_name": "Diego Fuentes Aranda",
+    "email": "diego.fuentes@example.invalid",
+    "phone": "+34 633 708 152",
+    "country": "ES",
+    "account_tier": "Pro"
+  },
+  {
+    "customer_id": "C-1004",
+    "full_name": "Inés Robles Cifuentes",
+    "email": "ines.robles@example.invalid",
+    "phone": "+34 644 316 925",
+    "country": "ES",
+    "account_tier": "Standard"
+  }
+]

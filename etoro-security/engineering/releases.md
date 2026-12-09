@@ -1,0 +1,1 @@
+# Simulated releases\n\n| Version | Date | Summary |\n|---|---|---|\n| v0.1.0 | 2026-01-15 | Initial skeleton |\n| v0.2.0 | 2026-03-20 | Account and profile services |\n| v0.3.0 | 2026-06-10 | Audit and security utilities |\n| v0.4.0 | 2026-09-05 | Fixture validation and CI |\n| v1.0.0-demo | 2026-12-01 | Training baseline |\n
